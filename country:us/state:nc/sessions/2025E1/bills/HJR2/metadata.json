@@ -1,0 +1,278 @@
+{
+  "legislative_session": "2025E1",
+  "identifier": "HJR 2",
+  "title": "Adjourn 2026 First Extra Session Sine Die.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "joint resolution"
+  ],
+  "subject": [
+    "GENERAL ASSEMBLY; RATIFIED; RESOLUTIONS",
+    "JOINT; CHAPTERED; ADJOURNMENT"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-nc-2025e1-hjr2"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Ch. Res 2026-7",
+      "date": "2026-10-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:17:38Z"
+      }
+    },
+    {
+      "description": "Ratified",
+      "date": "2026-10-07",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:17:38Z"
+      }
+    },
+    {
+      "description": "Ordered Enrolled",
+      "date": "2026-10-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:17:38Z"
+      }
+    },
+    {
+      "description": "Passed 3rd Reading",
+      "date": "2026-10-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:17:38Z"
+      }
+    },
+    {
+      "description": "Passed 2nd Reading",
+      "date": "2026-10-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:17:38Z"
+      }
+    },
+    {
+      "description": "Placed on Today's Calendar",
+      "date": "2026-10-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:17:38Z"
+      }
+    },
+    {
+      "description": "Withdrawn From Com",
+      "date": "2026-10-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:17:38Z"
+      }
+    },
+    {
+      "description": "Ref To Com On Rules and Operations of the Senate",
+      "date": "2026-10-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:17:38Z"
+      }
+    },
+    {
+      "description": "Passed 1st Reading",
+      "date": "2026-10-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:17:38Z"
+      }
+    },
+    {
+      "description": "Special Message Received From House",
+      "date": "2026-10-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:17:38Z"
+      }
+    },
+    {
+      "description": "Special Message Sent To Senate",
+      "date": "2026-10-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:17:38Z"
+      }
+    },
+    {
+      "description": "Passed 3rd Reading",
+      "date": "2026-10-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:17:38Z"
+      }
+    },
+    {
+      "description": "Passed 2nd Reading",
+      "date": "2026-10-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:17:38Z"
+      }
+    },
+    {
+      "description": "Added to Calendar",
+      "date": "2026-10-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:17:38Z"
+      }
+    },
+    {
+      "description": "Passed 1st Reading",
+      "date": "2026-10-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:17:38Z"
+      }
+    },
+    {
+      "description": "Filed",
+      "date": "2026-10-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:17:38Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Bell",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bell\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.ncleg.gov/Sessions/2025E1/Bills/House/PDF/H2v0.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Edition 1",
+      "links": [
+        {
+          "url": "https://www.ncleg.gov/Sessions/2025E1/Bills/House/PDF/H2v1.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Resolution 2026-7",
+      "links": [
+        {
+          "url": "https://www.ncleg.gov/Sessions/2025E1/Bills/House/PDF/H2v2.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Filed DRHJR30000-MC-1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025E1/20/0/DRHJR30000-MC-1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.ncleg.gov/BillLookUp/2025E1/H2",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:nc/government",
+    "name": "North Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:nc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-28T16:17:38Z"
+  }
+}

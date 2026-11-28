@@ -1,0 +1,14 @@
+{
+  "name": "House",
+  "classification": "lower",
+  "parent_id": "1e2dcc08-eb47-11f1-85b8-ba8bd5da7ed5",
+  "links": [],
+  "sources": [],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:nc/government",
+    "name": "North Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:nc"
+  }
+}
