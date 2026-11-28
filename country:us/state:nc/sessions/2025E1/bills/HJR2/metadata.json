@@ -273,6 +273,7 @@
     "division_id": "ocd-division/country:us/state:nc"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T16:17:38Z"
+    "logs_latest_update": "2026-11-28T16:17:38Z",
+    "text_extraction_latest_update": "2026-11-28T16:18:12.355763Z"
   }
 }
